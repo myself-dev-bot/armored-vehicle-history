@@ -1,0 +1,20 @@
+# 工作脚本、中间产物与验证截图
+工作文件/
+
+# 研究资料、抓取记录与候选图
+参考资料/
+
+# 内部作用域/运行元数据
+.qwenpaw/
+
+# Python / 构建 / 依赖 / 临时文件
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+build/
+*.log
+*.tmp
+.DS_Store

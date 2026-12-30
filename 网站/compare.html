@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>对比系统 · 装甲车发展史</title><link rel="stylesheet" href="assets/css/style.css"></head>
+<body><header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html"><b>装甲车发展史</b><span>ARMORED VEHICLE HISTORY</span></a>
+<button class="nav-toggle" aria-label="菜单">菜单</button><nav class="nav"><a href="index.html" class="">装甲车发展史</a><a href="compare.html" class="active">对比系统</a><a href="world/index.html" class="">世界装甲车</a><a href="gallery/index.html" class="">总图包</a><a href="methodology.html" class="">研究方法</a></nav>
+</div></header><main><section class="hero" style="padding-bottom:24px"><div class="wrap"><div class="breadcrumb"><a href="index.html">装甲车发展史</a><span>/</span>对比系统</div>
+<div class="kicker" style="margin-top:16px">COMPARE · 30 VEHICLES</div><h1 class="display" style="font-size:clamp(40px,6vw,70px)">对比系统</h1>
+<p class="lede">把中国装甲车和外国装甲车放进同一张表：搜索/筛选/排序，勾选 2–4 辆，比较重量、功率、单位功率、速度和主武器口径。</p></div></section>
+<section class="compare-page"><div class="wrap">
+<div class="compare-controls">
+<input id="q" type="search" placeholder="搜索型号 / 国家 / 关键词">
+<select id="country"><option value="all">全部国家</option><option value="cn">仅中国</option><option value="other">仅外国</option></select>
+<select id="gen"><option value="all">全部世代</option><option value="0">二战</option><option value="1">第一代</option><option value="2">第二代</option><option value="3">第三代</option><option value="4">第四代</option></select>
+<button class="btn" id="clear">清空选择</button>
+<span style="font-family:var(--mono);font-size:11px;color:var(--muted)">显示 <b id="shown">0</b> / <b id="total">0</b> · 已选 <b id="selcount">0</b></span>
+</div>
+<div class="compare-table-wrap"><table class="compare-table"><thead><tr>
+<th data-k="name">型号</th><th data-k="country">国家</th><th data-k="generation">世代</th><th data-k="weight">战斗全重</th><th data-k="crew">乘员</th><th data-k="gun">主武器</th><th data-k="missile">导弹</th><th data-k="hp">功率</th><th data-k="pwr">单位功率</th><th data-k="speed">公路速度</th><th data-k="amphibious">两栖</th><th data-k="protection">防护</th>
+</tr></thead><tbody id="tbody"></tbody></table></div>
+<div class="compare-panel"><h2>对比条</h2><div class="hint">点击表格行选择 2–4 辆；条形按全表最大值归一化，只用于相对比较。</div><div class="bars" id="bars"></div><div class="notes" id="notes"></div></div>
+</div></section></main>
+<footer class="footer"><div class="wrap footer-inner"><div><b>装甲车发展史</b><br>结构、投送与生存的迭代 · 公开资料研究 · <a href="参考资料.md">资料来源</a> · <a href="methodology.html">研究方法</a> · <a href="sponsor.html">赞助</a></div>
+<div>数据版本 2026-12-14 · 图片来自 Wikimedia Commons / 公开报道<br>本站为静态站点，离线可开；装甲车指 APC/IFV/轮式装甲车，主战坦克另见坦克发展史。</div></div></footer>
+<script src="assets/js/site.js"></script><script src="assets/data/armor.js"></script><script src="assets/js/compare.js"></script></body></html>
